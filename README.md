@@ -26,55 +26,65 @@ The agent uploads a dataset (data.txt), uses the integrated Code Interpreter Too
 ---
 
 ## 📁 Project Structure
-
+```
 .
 ├── agent.py            # Main application file
 ├── data.txt            # Example dataset to analyze
 ├── requirements.txt    # Python dependencies
 ├── .env                # Configuration file with project settings
-
+```
 ---
 
-## ⚙️ Setup
+## Setup
 
 ### 1. Clone the repository
-
+```
 git clone <your-repo-url>
 cd <project-folder>
+```
 
 ### 2. Create and activate a virtual environment
-
+```
 python -m venv labenv
+```
+
 # On Windows PowerShell
+```
 ./labenv/Scripts/Activate.ps1
+```
 # On macOS/Linux
+```
 source labenv/bin/activate
+```
 
 ### 3. Install dependencies
-
+```
 pip install -r requirements.txt
+```
 
 ### 4. Configure environment variables
 
 Create or edit a .env file with the following:
 
+```
 PROJECT_ENDPOINT="your_project_endpoint_here"
 MODEL_DEPLOYMENT_NAME="your_model"
+```
 
 Replace the placeholder values with your Azure AI Foundry project details.
 
 ---
 
-## ▶️ Run the Application
+## Run the Application
 
 1. Sign in to Azure (required even in Cloud Shell):
-
+```
 az login
-
+```
 2. Start the agent:
-
+```
 python agent.py
-
+```
 3. When the data is displayed, enter prompts such as:
 
 What's the category with the highest cost?
